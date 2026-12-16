@@ -8,6 +8,7 @@ $(call inherit-product, vendor/oneplus/cheeseburger/cheeseburger-vendor.mk)
 
 # Overlays
 PRODUCT_PACKAGES += \
+    CheeseburgerKeyHandlerResTarget \
     CheeseburgerLineagePlatformResTarget \
     CheeseburgerSettingsProviderResTarget \
     CheeseburgerSettingsResTarget
